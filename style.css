@@ -1,0 +1,62 @@
+*{
+
+
+
+margin: 0;
+font-family: 'Poppins', sans-serif;
+
+}
+
+
+
+.header{  
+
+background: #0c0351;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 55px;
+}
+
+.logo{
+    color: #fff;
+}
+
+
+.nav-links a{
+    color: #fff;
+    text-decoration: none;
+  
+    font-size: 18px;
+   padding: 0 45px;
+}
+
+.nav-links a:hover{
+background: #fff;
+color: #0c0351;
+border-radius: 30px;
+transition: 0.4s;
+
+}
+
+
+.login-button{
+    background: #fff;
+
+   font-size: 22px;
+    border-radius: 30px;
+    text-decoration: none;
+padding: 10px 25px;
+    color: #0c0351;
+
+    margin-left: 20px;
+   
+}
+
+.login-button:hover{
+    background: #0c0351;
+    color: #fff;
+    transition: 0.4s;
+}
+  
+
